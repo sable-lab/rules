@@ -5,7 +5,7 @@
     "textHistory": "main",
     "artifacts": "release"
   },
-  "generatedAt": "2026-12-28T14:41:17.996Z",
+  "generatedAt": "2026-12-29T01:32:51.723Z",
   "aborted": false,
   "abortReason": null,
   "summary": {
@@ -37,7 +37,7 @@
       "role": "通用广告拦截（adblockmihomolite）",
       "archived": false,
       "disabled": false,
-      "pushedAt": "2026-12-28T05:40:54Z",
+      "pushedAt": "2026-12-28T18:49:43Z",
       "staleDays": 0,
       "isStale": false,
       "skipped": false,
@@ -50,7 +50,7 @@
       "archived": false,
       "disabled": false,
       "pushedAt": "2026-12-27T21:40:28Z",
-      "staleDays": 0,
+      "staleDays": 1,
       "isStale": false,
       "skipped": false,
       "error": null
@@ -62,7 +62,7 @@
       "archived": false,
       "disabled": false,
       "pushedAt": "2026-12-22T15:34:10Z",
-      "staleDays": 5,
+      "staleDays": 6,
       "isStale": false,
       "skipped": false,
       "error": null
